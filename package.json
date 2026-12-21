@@ -1,21 +1,38 @@
 {
   "name": "crm-vue-invoices",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "CRM uchun hisob-faktura (invoice) moduli: Vue 3, Pinia, Vue Router, QQS hisoblash, PDF chop etish",
+  "description": "CRM hisob-faktura moduli: qisman to'lovlar, mijozlar bazasi, debitorlik qarzi hisoboti, QQS, PDF chop etish (Vue 3, Pinia, Vite)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "lint": "eslint ."
   },
   "dependencies": {
-    "pinia": "^2.3.0",
-    "vue": "^3.5.13",
-    "vue-router": "^4.5.0"
+    "pinia": "^2.3.1",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
     "@vitejs/plugin-vue": "^5.2.1",
-    "vite": "^6.0.7"
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "vite": "^6.0.7",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
